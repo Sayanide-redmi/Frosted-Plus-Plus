@@ -1,6 +1,6 @@
 # ❄️ Frosted++
 ## By Sayanide
-Credits to **refact0r** for the midnight theme.
+Original **Midnight Vencord** theme is licensed under MIT License. Copyright (c) 2025 refact0r. All rights reserved.
 
 A beautiful fork of the **Midnight Vencord** theme with fresh frosted glass overlays and enhanced customization.
 
